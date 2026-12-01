@@ -15,7 +15,13 @@ function ProductCard({ product }) {
       <div className="product-image-container">
         {badge && <span className="product-badge">{badge}</span>}
 
-        <img src={image} alt={title} className="product-image" />
+        <img
+          src={image}
+          alt={title}
+          className="product-image"
+          loading="lazy"
+          decoding="async"
+        />
 
         <button
           className="quick-add"

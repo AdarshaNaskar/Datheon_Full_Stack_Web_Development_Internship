@@ -10,7 +10,7 @@ import {
 import { useCart } from "../context/CartContext";
 import { convertToINR, formatRupees } from "../utils/currency";
 
-function CartDrawer({ isOpen, onClose }) {
+function CartDrawer({ isOpen, onClose, onCheckout }) {
   const { cart, removeFromCart, updateQuantity, calculateTotal } = useCart();
 
   const totals = calculateTotal();
@@ -52,7 +52,12 @@ function CartDrawer({ isOpen, onClose }) {
               {cart.map((item) => (
                 <div className="cart-item" key={item.id}>
                   <div className="cart-item-image">
-                    <img src={item.image} alt={item.title} />
+                    <img
+                      src={item.image}
+                      alt={item.title}
+                      loading="lazy"
+                      decoding="async"
+                    />
                   </div>
 
                   <div className="cart-item-details">
@@ -124,10 +129,7 @@ function CartDrawer({ isOpen, onClose }) {
                 <h3>{formatRupees(totals.total)}</h3>
               </div>
 
-              <button
-                className="checkout-button"
-                onClick={() => alert("Checkout coming soon!")}
-              >
+              <button className="checkout-button" onClick={onCheckout}>
                 Proceed to Checkout <FiArrowRight />
               </button>
 

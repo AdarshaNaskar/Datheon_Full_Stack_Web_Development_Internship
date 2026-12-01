@@ -8,6 +8,8 @@ import ProductGrid from "./components/ProductGrid";
 import CategoryFilter from "./components/CategoryFilter";
 import SearchBar from "./components/SearchBar";
 import CartDrawer from "./components/CartDrawer";
+import Footer from "./components/Footer";
+import CheckoutModel from "./components/CheckoutModel";
 
 import useProducts from "./hooks/useProducts";
 
@@ -17,6 +19,7 @@ function App() {
   const [activeCategory, setActiveCategory] = useState("All");
   const [searchTerm, setSearchTerm] = useState("");
   const [isCartOpen, setIsCartOpen] = useState(false);
+  const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
 
   const filteredProducts = useMemo(() => {
     return products.filter((product) => {
@@ -38,7 +41,9 @@ function App() {
     <>
       <Navbar onCartClick={() => setIsCartOpen(true)} />
 
-      <Hero />
+      <div id="home">
+        <Hero />
+      </div>
 
       <section className="shop-section" id="shop">
         <div className="shop-heading">
@@ -80,7 +85,34 @@ function App() {
         )}
       </section>
 
-      <CartDrawer isOpen={isCartOpen} onClose={() => setIsCartOpen(false)} />
+      <section className="about-section" id="about">
+        <span className="section-tag">✦ ABOUT NEXORA</span>
+
+        <h2>
+          SHOP BEYOND <span>ORDINARY.</span>
+        </h2>
+
+        <p>
+          NEXORA brings together quality, style, and convenience to make your
+          online shopping experience better.
+        </p>
+      </section>
+
+      <CartDrawer
+        isOpen={isCartOpen}
+        onClose={() => setIsCartOpen(false)}
+        onCheckout={() => {
+          setIsCartOpen(false);
+          setIsCheckoutOpen(true);
+        }}
+      />
+
+      <Footer />
+
+      <CheckoutModel
+        isOpen={isCheckoutOpen}
+        onClose={() => setIsCheckoutOpen(false)}
+      />
     </>
   );
 }

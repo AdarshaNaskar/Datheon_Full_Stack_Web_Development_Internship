@@ -26,9 +26,9 @@ function Navbar({ onCartClick }) {
           <span>{cartCount}</span>
         </button>
 
-        <button className="nav-cta">
+        <a href="#shop" className="nav-cta">
           Explore Store <FiArrowUpRight />
-        </button>
+        </a>
       </div>
     </nav>
   );
