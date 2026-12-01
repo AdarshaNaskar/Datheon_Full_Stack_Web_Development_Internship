@@ -10,8 +10,8 @@ The internship focuses on practical web development, responsive user interfaces,
 |---|---|---|---|
 | Task 01 | Developer Portfolio | Completed | https://dev-pf.netlify.app/ |
 | Task 02 | TaskFlow — Task Manager | Completed | https://task2-taskflow.netlify.app/ |
-| Task 03 | Atmos — Live Weather | Completed | https://nexora-dev-eight.vercel.app/ |
-| Task 04 | NEXORA — E-Commerce Storefront | Completed | https://weatherforecast-adn.netlify.app/ |
+| Task 03 | Atmos — Live Weather | Completed | https://weatherforecast-adn.netlify.app/ |
+| Task 04 | NEXORA — E-Commerce Storefront | Completed | https://nexora-dev-eight.vercel.app/ |
 
 ## 01. Developer Portfolio
 
