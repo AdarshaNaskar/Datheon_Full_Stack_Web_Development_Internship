@@ -2,6 +2,8 @@
 
 NEXORA is a modern, responsive e-commerce storefront built with React. It features a bold contemporary design, dynamic product listings, category filtering, search functionality, and a persistent shopping cart with a simulated checkout experience.
 
+Link- https://nexora-dev-eight.vercel.app/
+
 ## ✨ Features
 
 - **Dynamic Products:** Fetches product information from FakeStoreAPI.
